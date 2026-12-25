@@ -1,10 +1,14 @@
-# Basic-network-packet-tracer
-PACKET TRACER
-Connected two Pcs using a crossover cable.
-PC1: 10.10.10.1
-PC2: 10.10.10.2
-Subnet mask: 255.0.0.0
-Test: ping successful (0% loss)
+# Basic Network Setup (Cisco Packet Tracer)
 
-![Network](network.ping)
-![Ping](ping.png)
+Connected two PCs using a crossover cable.
+
+- PC1: 10.10.10.1
+- PC2: 10.10.10.2
+- Subnet mask: 255.0.0.0
+- Test: ping successful (0% loss)
+
+## Network
+![Network](Screenshot%202026-12-25%20014459.png)
+
+## Ping Result
+![Ping](Screenshot%202026-12-25%20014540.png)
